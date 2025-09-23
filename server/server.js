@@ -1,11 +1,11 @@
 import express from "express"
 import { configDotenv } from "dotenv"
-import cors from "cors"
+
 import bodyParser from "body-parser"
 import helmet from "helmet"
+import cors from "cors"
 import { rateLimit } from "express-rate-limit"
 import OpenAI from 'openai';
-
 
 const app = express()
 
